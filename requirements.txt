@@ -1,0 +1,14 @@
+apify-client
+google-genai
+python-dotenv
+pandas
+numpy
+pydantic
+requests
+Pillow
+matplotlib
+pydub
+yt-dlp
+tenacity
+pytest
+streamlit
