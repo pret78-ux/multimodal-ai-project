@@ -20,9 +20,9 @@ Person,Person,0.95,"[138, 774, 1000, 960]",blue,large,right,image_006
 Person,Person,0.95,"[448, 290, 646, 600]",black,medium,center,image_007
 Person,Person,0.94,"[336, 541, 521, 696]",black,medium,center,image_007
 Person,Person,0.92,"[365, 734, 531, 846]",beige,medium,right,image_007
-Person,Person,0.95,"[0, 0, 100, 100]",blue,medium,center,image_008
-Flag,Flag,0.91,"[0, 0, 100, 100]",red,large,left,image_008
-Flag,Flag,0.91,"[0, 0, 100, 100]",red,large,right,image_008
+Lebanese flag,Lebanese flag,0.98,"[202, 438, 399, 472]","red, white and green",small,center background,image_008
+Crystal chandelier,Crystal chandelier,0.96,"[97, 161, 187, 296]",gold and white,medium,top left,image_008
+Crystal chandelier,Crystal chandelier,0.95,"[97, 747, 188, 882]",gold and white,medium,top right,image_008
 Person,Person,0.95,"[438, 138, 642, 456]",black,medium,center,image_009
 Airplane,Airplane,0.92,"[264, 674, 303, 834]",white,small,right,image_009
 Window,Window,0.89,"[42, 65, 541, 941]",black,large,center,image_009

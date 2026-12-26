@@ -353,48 +353,48 @@
     "image_id": "image_008",
     "objects": [
       {
-        "label": "Person",
-        "class_type": "Person",
+        "label": "Lebanese flag",
+        "class_type": "Lebanese flag",
+        "confidence": 0.98,
+        "bbox": [
+          202,
+          438,
+          399,
+          472
+        ],
+        "color": "red, white and green",
+        "size": "small",
+        "position": "center background",
+        "image_id": "image_008"
+      },
+      {
+        "label": "Crystal chandelier",
+        "class_type": "Crystal chandelier",
+        "confidence": 0.96,
+        "bbox": [
+          97,
+          161,
+          187,
+          296
+        ],
+        "color": "gold and white",
+        "size": "medium",
+        "position": "top left",
+        "image_id": "image_008"
+      },
+      {
+        "label": "Crystal chandelier",
+        "class_type": "Crystal chandelier",
         "confidence": 0.95,
         "bbox": [
-          0,
-          0,
-          100,
-          100
+          97,
+          747,
+          188,
+          882
         ],
-        "color": "blue",
+        "color": "gold and white",
         "size": "medium",
-        "position": "center",
-        "image_id": "image_008"
-      },
-      {
-        "label": "Flag",
-        "class_type": "Flag",
-        "confidence": 0.91,
-        "bbox": [
-          0,
-          0,
-          100,
-          100
-        ],
-        "color": "red",
-        "size": "large",
-        "position": "left",
-        "image_id": "image_008"
-      },
-      {
-        "label": "Flag",
-        "class_type": "Flag",
-        "confidence": 0.91,
-        "bbox": [
-          0,
-          0,
-          100,
-          100
-        ],
-        "color": "red",
-        "size": "large",
-        "position": "right",
+        "position": "top right",
         "image_id": "image_008"
       }
     ]
