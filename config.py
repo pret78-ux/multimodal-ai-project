@@ -24,3 +24,6 @@ OUTPUT_DIR = BASE_DIR / "outputs"
 PROMPTS_DIR = BASE_DIR / "prompts"
 CACHE_DIR = BASE_DIR / "cache"
 LOGS_DIR = BASE_DIR / "logs"
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
