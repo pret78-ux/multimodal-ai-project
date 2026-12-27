@@ -1,0 +1,11 @@
+utc,model,version,modality,request_id,provider_id,input_tokens,output_tokens,thinking_tokens,estimated_usd,elapsed_s,cache_hit,status
+2026-12-23T12:02:19.720114+00:00,gemini-3.1-flash-lite,gemini-3.1-flash-lite,speech,6beda5c68f844bef970a1c3d1cdeee2e,Sbgra9GkN5y4qtsPvuOe8Q4,1223,270,0,,6.8972,False,invalid
+2026-12-23T12:02:28.520992+00:00,gemini-3.1-flash-lite,gemini-3.1-flash-lite,speech,c53ff36ac76d4721a3436261410636f6,T7gra8H3HOXQz7IPrOWe0A0,1223,270,0,,7.8002,False,invalid
+2026-12-23T12:02:37.450988+00:00,gemini-3.1-flash-lite,gemini-3.1-flash-lite,speech,6372c1c34f2a4500bec48b764acbcb70,W7gra_GNKYW8qtsPi7mP-AE,1223,270,0,,6.9297,False,invalid
+2026-12-23T12:02:46.305771+00:00,gemini-3.1-flash-lite,gemini-3.1-flash-lite,speech,68270e11907c4adeb1c66ee51487512f,ZLgra9KsLuyKqtsPh-780Ac,1223,270,0,,4.854,False,invalid
+2026-12-23T12:03:14.640785+00:00,gemini-3.1-flash-lite,gemini-3.1-flash-lite,speech,69c1d03417b14fcf89667579f8845c14,ergra_HLLLKw6dkPmP2K4AU,1246,264,0,,11.0459,False,ok
+2026-12-23T12:03:25.343751+00:00,gemini-3.1-flash-lite,gemini-3.1-flash-lite,vision,bd3f48d020564eefb002d33f350e8234,irgra8jKLomnqtsPxMm_-AY,1178,243,0,,6.5915,False,ok
+2026-12-23T12:03:33.445961+00:00,gemini-3.1-flash-lite,gemini-3.1-flash-lite,speech,a860eb9ed89b4887bbf9f8241c884361,hrgra5eIFri-qtsP0cLkoAE,2098,400,0,,18.7887,False,ok
+2026-12-23T12:03:38.494393+00:00,gemini-3.1-flash-lite,gemini-3.1-flash-lite,speech,6a234050163441ed8299ff85812b27bf,mLgra5e7Jb_rz7IPnazNwQ0,1380,277,0,,5.0416,False,ok
+2026-12-23T12:04:08.863131+00:00,gemini-3.1-flash-lite,gemini-3.1-flash-lite,speech,95000a5814214a6bb7df00a51e96675e,nbgra7n2MOGHz7IPk_KLqQs,1904,346,0,,30.3482,False,ok
+2026-12-23T12:04:15.678801+00:00,gemini-3.1-flash-lite,gemini-3.1-flash-lite,speech,124902245518445a9ab1416b55e81bdf,vbgra66nN_SU6dkP2rreiQI,1532,255,0,,6.7909,False,ok
