@@ -1,0 +1,8 @@
+Analyze this image and identify the 3 most important objects in this image
+Return JSON with a list "objects", where each item has:
+- "label": singular noun (e.g. "Person", "Car", "Laptop")
+- "confidence": float 0 to 1
+- "bbox": [ymin, xmin, ymax, xmax] from 0 to 1000
+- "color": lowercase color
+- "size": "small", "medium", or "large"
+- "position": "left", "center", or "right"
