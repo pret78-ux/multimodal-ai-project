@@ -25,9 +25,12 @@ PROMPTS_DIR = BASE_DIR / "prompts"
 CACHE_DIR = BASE_DIR / "cache"
 LOGS_DIR = BASE_DIR / "logs"
 
-ROOT = BASE_DIR 
-MIN_TRACKS = MIN_AUDIO_TRACKS 
-SEED = 42 
-ACTOR = "apify/instagram-reel-scraper" 
-def reel_link(url=""): 
+# Compatibility settings for Speech pipeline
+ROOT = BASE_DIR
+MIN_TRACKS = MIN_AUDIO_TRACKS
+SEED = 42
+ACTOR = "apify/instagram-reel-scraper"
+
+def reel_link(url=""):
     return url
+
