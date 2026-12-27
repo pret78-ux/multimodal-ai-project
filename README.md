@@ -188,5 +188,4 @@ The shared `LLMClient` provides three main methods (`analyze_text()`, `analyze_i
 - **Team Collaboration:** ChatGPT was also used by team members to assist with debugging and testing across the text and speech modules, with all final outputs manually validated by each owner.
 
 ## 14. Conclusion
-
 This project demonstrates how a single multimodal LLM (`gemini-3.5-flash-lite`) can process text, images, and audio within a unified, object-oriented Python architecture to produce reproducible social media analytics.
