@@ -7,10 +7,12 @@ from src.llm.llm_client import LLMClient
 from src.text.text_analyzer import TextAnalyzer
 
 
-def main():
+def main(client=None):
     load_dotenv()
 
-    client = LLMClient()
+    if client is None:
+        client = LLMClient()
+
     analyzer = TextAnalyzer(client, batch_size=10)
 
     comments = analyzer.load_comments()
