@@ -8,9 +8,9 @@
         "confidence": 0.95,
         "bbox": [
           438,
-          59,
+          61,
           930,
-          542
+          548
         ],
         "color": "beige",
         "size": "large",
@@ -23,7 +23,7 @@
         "confidence": 0.95,
         "bbox": [
           447,
-          408,
+          405,
           1000,
           1000
         ],
@@ -35,12 +35,12 @@
       {
         "label": "Microphone",
         "class_type": "Microphone",
-        "confidence": 0.93,
+        "confidence": 0.92,
         "bbox": [
-          761,
-          28,
-          958,
-          297
+          759,
+          153,
+          959,
+          299
         ],
         "color": "black",
         "size": "small",
@@ -55,7 +55,7 @@
       {
         "label": "Person",
         "class_type": "Person",
-        "confidence": 0.94,
+        "confidence": 0.95,
         "bbox": [
           485,
           0,
@@ -70,31 +70,31 @@
       {
         "label": "Monitor",
         "class_type": "Monitor",
-        "confidence": 0.95,
+        "confidence": 0.92,
         "bbox": [
-          68,
-          0,
-          455,
-          723
+          387,
+          715,
+          536,
+          1000
         ],
-        "color": "blue",
+        "color": "white",
         "size": "large",
-        "position": "center",
+        "position": "right",
         "image_id": "image_002"
       },
       {
         "label": "Monitor",
         "class_type": "Monitor",
-        "confidence": 0.91,
+        "confidence": 0.94,
         "bbox": [
-          383,
-          715,
-          542,
-          1000
+          60,
+          0,
+          459,
+          728
         ],
-        "color": "white",
-        "size": "medium",
-        "position": "right",
+        "color": "blue",
+        "size": "large",
+        "position": "left",
         "image_id": "image_002"
       }
     ]
@@ -110,7 +110,7 @@
           110,
           316,
           392,
-          742
+          744
         ],
         "color": "black",
         "size": "large",
@@ -123,8 +123,8 @@
         "confidence": 0.95,
         "bbox": [
           0,
-          48,
-          626,
+          46,
+          628,
           256
         ],
         "color": "red",
@@ -138,9 +138,9 @@
         "confidence": 0.95,
         "bbox": [
           0,
-          773,
-          624,
-          950
+          768,
+          628,
+          953
         ],
         "color": "black",
         "size": "large",
@@ -157,10 +157,10 @@
         "class_type": "Person",
         "confidence": 0.95,
         "bbox": [
-          433,
+          434,
           143,
           715,
-          426
+          429
         ],
         "color": "black",
         "size": "medium",
@@ -168,29 +168,29 @@
         "image_id": "image_004"
       },
       {
-        "label": "Microphone",
-        "class_type": "Microphone",
-        "confidence": 0.89,
+        "label": "Building",
+        "class_type": "Building",
+        "confidence": 0.92,
         "bbox": [
-          589,
-          253,
-          709,
-          304
+          0,
+          0,
+          778,
+          999
         ],
-        "color": "red",
-        "size": "small",
-        "position": "left",
+        "color": "beige",
+        "size": "large",
+        "position": "center",
         "image_id": "image_004"
       },
       {
         "label": "Sign",
         "class_type": "Sign",
-        "confidence": 0.92,
+        "confidence": 0.89,
         "bbox": [
-          214,
-          0,
-          359,
-          999
+          217,
+          103,
+          344,
+          891
         ],
         "color": "white",
         "size": "large",
@@ -205,7 +205,7 @@
       {
         "label": "Person",
         "class_type": "Person",
-        "confidence": 0.95,
+        "confidence": 0.98,
         "bbox": [
           38,
           217,
@@ -218,32 +218,32 @@
         "image_id": "image_005"
       },
       {
-        "label": "Glove",
-        "class_type": "Glove",
-        "confidence": 0.9,
+        "label": "Hologram",
+        "class_type": "Hologram",
+        "confidence": 0.95,
         "bbox": [
-          372,
-          217,
+          188,
+          0,
           550,
-          424
+          308
         ],
-        "color": "grey",
-        "size": "small",
+        "color": "blue",
+        "size": "medium",
         "position": "left",
         "image_id": "image_005"
       },
       {
-        "label": "Hologram",
-        "class_type": "Hologram",
-        "confidence": 0.88,
+        "label": "Glove",
+        "class_type": "Glove",
+        "confidence": 0.9,
         "bbox": [
-          202,
-          71,
-          508,
-          313
+          375,
+          217,
+          561,
+          431
         ],
-        "color": "blue",
-        "size": "medium",
+        "color": "grey",
+        "size": "small",
         "position": "left",
         "image_id": "image_005"
       }
@@ -257,9 +257,9 @@
         "class_type": "Person",
         "confidence": 0.95,
         "bbox": [
-          316,
-          344,
-          1000,
+          312,
+          342,
+          996,
           658
         ],
         "color": "black",
@@ -274,7 +274,7 @@
         "bbox": [
           297,
           42,
-          1000,
+          996,
           259
         ],
         "color": "blue",
@@ -288,7 +288,7 @@
         "confidence": 0.95,
         "bbox": [
           138,
-          774,
+          771,
           1000,
           960
         ],
@@ -307,13 +307,13 @@
         "class_type": "Person",
         "confidence": 0.95,
         "bbox": [
-          448,
+          431,
           290,
           646,
-          600
+          601
         ],
         "color": "black",
-        "size": "medium",
+        "size": "large",
         "position": "center",
         "image_id": "image_007"
       },
@@ -322,10 +322,10 @@
         "class_type": "Person",
         "confidence": 0.94,
         "bbox": [
-          336,
+          329,
           541,
           521,
-          696
+          695
         ],
         "color": "black",
         "size": "medium",
@@ -337,14 +337,14 @@
         "class_type": "Person",
         "confidence": 0.92,
         "bbox": [
-          365,
-          734,
-          531,
-          846
+          446,
+          51,
+          644,
+          233
         ],
-        "color": "beige",
-        "size": "medium",
-        "position": "right",
+        "color": "black",
+        "size": "large",
+        "position": "left",
         "image_id": "image_007"
       }
     ]
@@ -353,48 +353,48 @@
     "image_id": "image_008",
     "objects": [
       {
-        "label": "Lebanese flag",
-        "class_type": "Lebanese flag",
-        "confidence": 0.98,
-        "bbox": [
-          202,
-          438,
-          399,
-          472
-        ],
-        "color": "red, white and green",
-        "size": "small",
-        "position": "center background",
-        "image_id": "image_008"
-      },
-      {
-        "label": "Crystal chandelier",
-        "class_type": "Crystal chandelier",
-        "confidence": 0.96,
-        "bbox": [
-          97,
-          161,
-          187,
-          296
-        ],
-        "color": "gold and white",
-        "size": "medium",
-        "position": "top left",
-        "image_id": "image_008"
-      },
-      {
-        "label": "Crystal chandelier",
-        "class_type": "Crystal chandelier",
+        "label": "Person",
+        "class_type": "Person",
         "confidence": 0.95,
         "bbox": [
-          97,
-          747,
-          188,
-          882
+          286,
+          452,
+          463,
+          535
         ],
-        "color": "gold and white",
+        "color": "blue",
         "size": "medium",
-        "position": "top right",
+        "position": "center",
+        "image_id": "image_008"
+      },
+      {
+        "label": "Flag",
+        "class_type": "Flag",
+        "confidence": 0.91,
+        "bbox": [
+          210,
+          441,
+          400,
+          472
+        ],
+        "color": "red",
+        "size": "small",
+        "position": "center",
+        "image_id": "image_008"
+      },
+      {
+        "label": "Text",
+        "class_type": "Text",
+        "confidence": 0.89,
+        "bbox": [
+          727,
+          87,
+          927,
+          930
+        ],
+        "color": "turquoise",
+        "size": "large",
+        "position": "center",
         "image_id": "image_008"
       }
     ]
@@ -410,7 +410,7 @@
           438,
           138,
           642,
-          456
+          457
         ],
         "color": "black",
         "size": "medium",
@@ -420,11 +420,11 @@
       {
         "label": "Airplane",
         "class_type": "Airplane",
-        "confidence": 0.92,
+        "confidence": 0.91,
         "bbox": [
           264,
           674,
-          303,
+          304,
           834
         ],
         "color": "white",
@@ -433,16 +433,16 @@
         "image_id": "image_009"
       },
       {
-        "label": "Window",
-        "class_type": "Window",
+        "label": "Monitor",
+        "class_type": "Monitor",
         "confidence": 0.89,
         "bbox": [
-          42,
-          65,
-          541,
-          941
+          531,
+          155,
+          638,
+          811
         ],
-        "color": "black",
+        "color": "blue",
         "size": "large",
         "position": "center",
         "image_id": "image_009"
@@ -460,25 +460,10 @@
           268,
           113,
           561,
-          238
+          235
         ],
         "color": "white",
-        "size": "large",
-        "position": "left",
-        "image_id": "image_010"
-      },
-      {
-        "label": "Person",
-        "class_type": "Person",
-        "confidence": 0.96,
-        "bbox": [
-          241,
-          240,
-          551,
-          373
-        ],
-        "color": "black",
-        "size": "large",
+        "size": "medium",
         "position": "left",
         "image_id": "image_010"
       },
@@ -487,13 +472,28 @@
         "class_type": "Person",
         "confidence": 0.95,
         "bbox": [
-          260,
-          371,
+          238,
+          241,
           551,
-          484
+          372
+        ],
+        "color": "black",
+        "size": "medium",
+        "position": "left",
+        "image_id": "image_010"
+      },
+      {
+        "label": "Person",
+        "class_type": "Person",
+        "confidence": 0.94,
+        "bbox": [
+          260,
+          369,
+          549,
+          486
         ],
         "color": "blue",
-        "size": "large",
+        "size": "medium",
         "position": "center",
         "image_id": "image_010"
       }
