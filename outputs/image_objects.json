@@ -7,45 +7,42 @@
         "class_type": "Person",
         "confidence": 0.95,
         "bbox": [
-          438,
-          59,
-          933,
-          551
+          452,
+          404,
+          1000,
+          999
         ],
-        "color": "beige",
+        "color": "red",
         "size": "large",
-        "position": "left",
-        "image_id": "image_001"
+        "position": "right"
       },
       {
         "label": "Person",
         "class_type": "Person",
         "confidence": 0.95,
         "bbox": [
-          448,
-          399,
-          1000,
-          999
+          431,
+          61,
+          927,
+          542
         ],
-        "color": "red",
+        "color": "beige",
         "size": "large",
-        "position": "right",
-        "image_id": "image_001"
+        "position": "left"
       },
       {
         "label": "Microphone",
         "class_type": "Microphone",
-        "confidence": 0.9,
+        "confidence": 0.92,
         "bbox": [
-          762,
+          764,
           173,
-          902,
-          297
+          904,
+          296
         ],
         "color": "black",
         "size": "small",
-        "position": "left",
-        "image_id": "image_001"
+        "position": "left"
       }
     ]
   },
@@ -55,53 +52,50 @@
       {
         "label": "Person",
         "class_type": "Person",
-        "confidence": 0.95,
+        "confidence": 0.94,
         "bbox": [
           [
-            495,
+            494,
             0,
             946,
-            281
+            273
           ]
         ],
         "color": "yellow",
         "size": "large",
-        "position": "left",
-        "image_id": "image_002"
+        "position": "left"
       },
       {
-        "label": "Screen",
-        "class_type": "Screen",
-        "confidence": 0.92,
+        "label": "Monitor",
+        "class_type": "Monitor",
+        "confidence": 0.89,
         "bbox": [
           [
             69,
             0,
-            452,
-            722
+            453,
+            715
           ]
         ],
-        "color": "black",
+        "color": "multi",
         "size": "large",
-        "position": "center",
-        "image_id": "image_002"
+        "position": "center"
       },
       {
-        "label": "Text",
-        "class_type": "Text",
-        "confidence": 0.94,
+        "label": "Monitor",
+        "class_type": "Monitor",
+        "confidence": 0.82,
         "bbox": [
           [
-            574,
-            233,
-            731,
-            878
+            393,
+            725,
+            532,
+            1000
           ]
         ],
         "color": "white",
         "size": "medium",
-        "position": "center",
-        "image_id": "image_002"
+        "position": "right"
       }
     ]
   },
@@ -113,30 +107,28 @@
         "class_type": "Person",
         "confidence": 0.98,
         "bbox": [
-          97,
+          110,
           316,
           392,
-          744
+          742
         ],
         "color": "black",
         "size": "large",
-        "position": "center",
-        "image_id": "image_003"
+        "position": "center"
       },
       {
         "label": "Flag",
         "class_type": "Flag",
         "confidence": 0.95,
         "bbox": [
-          2,
+          0,
           48,
-          617,
-          268
+          628,
+          256
         ],
         "color": "red",
         "size": "large",
-        "position": "left",
-        "image_id": "image_003"
+        "position": "left"
       },
       {
         "label": "Flag",
@@ -145,13 +137,12 @@
         "bbox": [
           0,
           771,
-          626,
-          954
+          628,
+          952
         ],
         "color": "black",
         "size": "large",
-        "position": "right",
-        "image_id": "image_003"
+        "position": "right"
       }
     ]
   },
@@ -165,43 +156,40 @@
         "bbox": [
           433,
           143,
-          715,
-          435
+          718,
+          433
         ],
         "color": "black",
         "size": "medium",
-        "position": "left",
-        "image_id": "image_004"
+        "position": "left"
       },
       {
-        "label": "Microphone",
-        "class_type": "Microphone",
+        "label": "Building",
+        "class_type": "Building",
         "confidence": 0.92,
         "bbox": [
-          588,
-          253,
-          711,
-          304
+          0,
+          0,
+          708,
+          1000
         ],
-        "color": "red",
-        "size": "small",
-        "position": "center",
-        "image_id": "image_004"
+        "color": "beige",
+        "size": "large",
+        "position": "center"
       },
       {
         "label": "Sign",
         "class_type": "Sign",
-        "confidence": 0.96,
+        "confidence": 0.94,
         "bbox": [
           217,
-          1,
-          359,
-          999
+          55,
+          363,
+          939
         ],
         "color": "white",
         "size": "large",
-        "position": "center",
-        "image_id": "image_004"
+        "position": "center"
       }
     ]
   },
@@ -215,43 +203,40 @@
         "bbox": [
           38,
           217,
-          648,
+          641,
           1000
         ],
         "color": "brown",
         "size": "large",
-        "position": "right",
-        "image_id": "image_005"
+        "position": "right"
       },
       {
-        "label": "Glove",
-        "class_type": "Glove",
-        "confidence": 0.89,
+        "label": "Helmet",
+        "class_type": "Helmet",
+        "confidence": 0.9,
         "bbox": [
-          377,
-          220,
-          561,
-          434
+          39,
+          617,
+          256,
+          1000
         ],
         "color": "grey",
-        "size": "medium",
-        "position": "left",
-        "image_id": "image_005"
+        "size": "small",
+        "position": "right"
       },
       {
         "label": "Screen",
         "class_type": "Screen",
-        "confidence": 0.91,
+        "confidence": 0.88,
         "bbox": [
-          188,
-          10,
-          573,
-          316
+          187,
+          0,
+          576,
+          322
         ],
         "color": "blue",
         "size": "large",
-        "position": "left",
-        "image_id": "image_005"
+        "position": "left"
       }
     ]
   },
@@ -265,28 +250,26 @@
         "bbox": [
           316,
           344,
-          994,
+          1000,
           658
         ],
         "color": "black",
         "size": "large",
-        "position": "center",
-        "image_id": "image_006"
+        "position": "center"
       },
       {
         "label": "Person",
         "class_type": "Person",
         "confidence": 0.95,
         "bbox": [
-          292,
+          297,
           42,
-          995,
-          259
+          1000,
+          256
         ],
         "color": "blue",
         "size": "large",
-        "position": "left",
-        "image_id": "image_006"
+        "position": "left"
       },
       {
         "label": "Person",
@@ -294,14 +277,13 @@
         "confidence": 0.95,
         "bbox": [
           138,
-          771,
-          994,
-          958
+          761,
+          1000,
+          960
         ],
         "color": "blue",
         "size": "large",
-        "position": "right",
-        "image_id": "image_006"
+        "position": "right"
       }
     ]
   },
@@ -313,45 +295,42 @@
         "class_type": "Person",
         "confidence": 0.95,
         "bbox": [
-          433,
-          291,
+          434,
+          50,
           646,
-          602
+          229
         ],
         "color": "black",
         "size": "medium",
-        "position": "center",
-        "image_id": "image_007"
+        "position": "left"
       },
       {
         "label": "Person",
         "class_type": "Person",
-        "confidence": 0.94,
+        "confidence": 0.92,
         "bbox": [
-          329,
-          541,
-          518,
-          693
+          441,
+          293,
+          648,
+          597
         ],
-        "color": "black",
-        "size": "medium",
-        "position": "center",
-        "image_id": "image_007"
+        "color": "brown",
+        "size": "large",
+        "position": "center"
       },
       {
         "label": "Person",
         "class_type": "Person",
         "confidence": 0.91,
         "bbox": [
-          457,
+          452,
           771,
-          644,
+          645,
           940
         ],
         "color": "white",
         "size": "medium",
-        "position": "right",
-        "image_id": "image_007"
+        "position": "right"
       }
     ]
   },
@@ -363,45 +342,42 @@
         "class_type": "Person",
         "confidence": 0.95,
         "bbox": [
-          286,
+          290,
           452,
           463,
           535
         ],
         "color": "blue",
         "size": "medium",
-        "position": "center",
-        "image_id": "image_008"
+        "position": "center"
       },
       {
         "label": "Flag",
         "class_type": "Flag",
-        "confidence": 0.92,
+        "confidence": 0.93,
         "bbox": [
           210,
           441,
           400,
-          472
+          467
         ],
         "color": "red",
         "size": "small",
-        "position": "center",
-        "image_id": "image_008"
+        "position": "center"
       },
       {
         "label": "Text",
         "class_type": "Text",
-        "confidence": 0.97,
+        "confidence": 0.92,
         "bbox": [
-          731,
-          87,
+          723,
+          86,
           927,
-          930
+          927
         ],
-        "color": "turquoise",
+        "color": "cyan",
         "size": "large",
-        "position": "center",
-        "image_id": "image_008"
+        "position": "center"
       }
     ]
   },
@@ -416,17 +392,16 @@
           438,
           138,
           642,
-          457
+          458
         ],
         "color": "black",
         "size": "medium",
-        "position": "left",
-        "image_id": "image_009"
+        "position": "left"
       },
       {
         "label": "Airplane",
         "class_type": "Airplane",
-        "confidence": 0.91,
+        "confidence": 0.92,
         "bbox": [
           264,
           677,
@@ -435,23 +410,21 @@
         ],
         "color": "white",
         "size": "small",
-        "position": "right",
-        "image_id": "image_009"
+        "position": "right"
       },
       {
-        "label": "Monitor",
-        "class_type": "Monitor",
+        "label": "Window",
+        "class_type": "Window",
         "confidence": 0.89,
         "bbox": [
-          535,
-          122,
-          641,
-          842
+          18,
+          64,
+          638,
+          941
         ],
-        "color": "blue",
+        "color": "black",
         "size": "large",
-        "position": "center",
-        "image_id": "image_009"
+        "position": "center"
       }
     ]
   },
@@ -463,45 +436,42 @@
         "class_type": "Person",
         "confidence": 0.95,
         "bbox": [
-          268,
-          113,
-          561,
-          238
-        ],
-        "color": "white",
-        "size": "medium",
-        "position": "left",
-        "image_id": "image_010"
-      },
-      {
-        "label": "Person",
-        "class_type": "Person",
-        "confidence": 0.95,
-        "bbox": [
-          242,
-          241,
-          551,
+          233,
+          239,
+          553,
           372
         ],
         "color": "black",
         "size": "medium",
-        "position": "left",
-        "image_id": "image_010"
+        "position": "center"
       },
       {
         "label": "Person",
         "class_type": "Person",
         "confidence": 0.95,
         "bbox": [
-          260,
-          370,
-          551,
-          483
+          261,
+          372,
+          553,
+          484
         ],
         "color": "blue",
         "size": "medium",
-        "position": "center",
-        "image_id": "image_010"
+        "position": "center"
+      },
+      {
+        "label": "Person",
+        "class_type": "Person",
+        "confidence": 0.95,
+        "bbox": [
+          251,
+          484,
+          549,
+          606
+        ],
+        "color": "black",
+        "size": "medium",
+        "position": "center"
       }
     ]
   }
